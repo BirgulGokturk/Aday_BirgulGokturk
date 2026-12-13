@@ -11,7 +11,7 @@ CSV dosyaları `.py` dosyalarıyla aynı klasörde (`Kod/`) hazırdır; ayrıca 
 
 ## Çalıştırma
 
-### Google Colab (en kolay yol)
+### Google Colab 
 
 [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BirgulGokturk/Aday_BirgulGokturk/blob/main/Colab_Calistir.ipynb)
 
